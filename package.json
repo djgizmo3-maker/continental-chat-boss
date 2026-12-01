@@ -1,0 +1,23 @@
+{
+  "name": "continental-chat-boss",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared Discord moderation bot with voice lockdown, city maintenance, slowmode, and confirmed purging.",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/djgizmo3-maker/continental-chat-boss.git"
+  },
+  "homepage": "https://github.com/djgizmo3-maker/continental-chat-boss",
+  "bugs": {
+    "url": "https://github.com/djgizmo3-maker/continental-chat-boss/issues"
+  },
+  "engines": { "node": ">=24 <25" },
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "deploy": "node --env-file=.env src/deploy.js",
+    "test": "node --test"
+  },
+  "dependencies": { "discord.js": "^14.28.1" }
+}
